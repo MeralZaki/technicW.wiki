@@ -1,1 +1,2 @@
-[function documentaion](#https://github.com/MeralZaki/technicW.wiki.git)
+[function documentaion](#function-documentaion)
+[task orinted](#task-orinted)
