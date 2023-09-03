@@ -1,1 +1,1 @@
-[function documentaion](#)
+[function documentaion](#https://github.com/MeralZaki/technicW.wiki.git)
